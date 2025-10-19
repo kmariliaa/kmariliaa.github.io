@@ -1,0 +1,17 @@
+.hero-section {
+	height:50vh;
+	background-image:url('../img/dance.jpg');
+	background-size:cover;
+	background-repeat:no-repeat;
+	background-position: bottom center;
+
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.hero-section h1 {
+	text-align: center;
+	background-color: white;
+	font-size: 50px;
+}
